@@ -1,0 +1,5 @@
+1. Technology category generates the highest sales and profit, making it the top-performing category.
+
+2. Sales show an overall upward trend over time, with strong growth in recent periods.
+
+3. The West region contributes the maximum revenue, while some regions have lower profitability.
